@@ -1,0 +1,13 @@
+name: CustomItems
+version: 1.0
+main: me.custom.items.CustomItems
+api-version: '26.3'
+description: Кирка (бур, магнит, автоплавка), трапка и стан
+commands:
+  cgive:
+    description: Выдать кастомный предмет
+    usage: /cgive <pickaxe|trap|stun> [игрок]
+    permission: customitems.give
+permissions:
+  customitems.give:
+    default: op

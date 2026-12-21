@@ -1,1 +1,17 @@
+pickaxe:
+  drill: true        # бур (сломать с Shift - бур выключается)
+  radius: 1          # 1 = 3x3, 2 = 5x5
+  magnet: true       # дроп сразу в инвентарь
+  autosmelt: true    # автоплавка (не работает с Шёлковым касанием)
 
+trap:
+  material: OBSIDIAN
+  radius: 2          # 2 = внутри 3x3
+  height: 3          # высота внутри
+  duration-seconds: 15
+  cooldown-seconds: 30
+
+stun:
+  radius: 6
+  duration-seconds: 5   # сколько секунд нельзя летать и юзать фейерверк
+  cooldown-seconds: 20
