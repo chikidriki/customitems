@@ -46,9 +46,10 @@ public final class CustomItems extends JavaPlugin implements TabExecutor {
             sender.sendMessage("Игрок не найден.");
             return true;
         }
-        target.getInventory().addItem(item).values()
-                .forEach(left -> target.getWorld().dropItemNaturally(target.getLocation(), left));
-        sender.sendMessage("Выдано: " + args[0] + " -> " + target.getName());
+        final Player t = target;
+        t.getInventory().addItem(item).values()
+                .forEach(left -> t.getWorld().dropItemNaturally(t.getLocation(), left));
+        sender.sendMessage("Выдано: " + args[0] + " -> " + t.getName());
         return true;
     }
 
